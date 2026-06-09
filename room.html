@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Chainsaw Connect Meeting</title>
+
+<link rel="stylesheet"
+href="css/room.css">
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="room-container">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<div class="brand">
+
+<h2>⚡ Chainsaw Connect</h2>
+
+</div>
+
+<div class="menu">
+
+<button id="videoBtn">
+
+<i class="fa-solid fa-video"></i>
+
+<span>Video</span>
+
+</button>
+
+<button id="micBtn">
+
+<i class="fa-solid fa-microphone"></i>
+
+<span>Mic</span>
+
+</button>
+
+<button id="screenBtn">
+
+<i class="fa-solid fa-desktop"></i>
+
+<span>Share</span>
+
+</button>
+
+<button id="whiteboardToggle">
+
+<i class="fa-solid fa-pen"></i>
+
+<span>Board</span>
+
+</button>
+
+<button id="chatToggle">
+
+<i class="fa-solid fa-comment"></i>
+
+<span>Chat</span>
+
+</button>
+
+<button id="fileToggle">
+
+<i class="fa-solid fa-file"></i>
+
+<span>Files</span>
+
+</button>
+
+<button id="leaveBtn">
+
+<i class="fa-solid fa-phone"></i>
+
+<span>Leave</span>
+
+</button>
+
+</div>
+
+</aside>
+
+<!-- MAIN -->
+
+<main class="meeting-area">
+
+<header class="meeting-header">
+
+<h1>
+
+Chainsaw Connect Meeting Room
+
+</h1>
+
+<div class="meeting-info">
+
+Room #001
+
+</div>
+
+</header>
+
+<section id="video-grid"
+class="video-grid">
+
+<video
+id="localVideo"
+autoplay
+muted
+playsinline>
+
+</video>
+
+</section>
+
+</main>
+
+<!-- CHAT -->
+
+<div id="chatPanel"
+class="chat-panel">
+
+<div class="panel-header">
+
+<h3>Meeting Chat</h3>
+
+</div>
+
+<div id="messages"
+class="messages">
+
+</div>
+
+<div class="chat-input">
+
+<input
+type="text"
+id="messageInput"
+placeholder="Type Message...">
+
+<button
+id="sendBtn">
+
+Send
+
+</button>
+
+</div>
+
+</div>
+
+<!-- WHITEBOARD -->
+
+<div id="whiteboardPanel"
+class="whiteboard-panel">
+
+<div class="panel-header">
+
+<h3>Whiteboard</h3>
+
+<button id="clearBoard">
+
+Clear
+
+</button>
+
+</div>
+
+<canvas
+id="board"
+width="800"
+height="600">
+
+</canvas>
+
+</div>
+
+<!-- FILE SHARE -->
+
+<div
+id="filePanel"
+class="file-panel">
+
+<h3>File Sharing</h3>
+
+<input
+type="file"
+id="fileInput">
+
+<div id="fileList">
+
+</div>
+
+</div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.0/fabric.min.js"></script>
+
+<script src="js/socket.js"></script>
+<script src="js/room.js"></script>
+<script src="js/whiteboard.js"></script>
+<script src="/socket.io/socket.io.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.0/fabric.min.js"></script>
+
+<script src="js/socket.js"></script>
+<script src="js/room.js"></script>
+<script src="js/whiteboard.js"></script>
+
+</body>
+
+</html>
